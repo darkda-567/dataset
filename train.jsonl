@@ -1,0 +1,10 @@
+{prompt ¿Cuál es la capital de Francia, response París.}
+{prompt Suma 25 y 17., response La suma de 25 y 17 es 42.}
+{prompt Traduce 'hello' al español., response Hola.}
+{prompt Escribe un breve haiku sobre la luna., response Luna brillante,nreflejo en el río,nnoche tranquila.}
+{prompt Convierte 100 grados Celsius a Fahrenheit., response 100 grados Celsius equivalen a 212 grados Fahrenheit.}
+{prompt Resume el argumento de 'Cenicienta'., response Una joven maltratada por su madrastra asiste al baile real gracias a la ayuda de su hada madrina y conquista el corazón del príncipe.}
+{prompt Define inteligencia artificial., response La inteligencia artificial es la simulación de procesos inteligentes por máquinas, especialmente sistemas computacionales.}
+{prompt Da un ejemplo de un animal mamífero que vuela., response El murciélago es un mamífero que puede volar.}
+{prompt Genera un chiste corto sobre programadores., response ¿Por qué los programadores confunden Halloween con Navidad Porque OCT 31 = DEC 25.}
+{prompt Explica brevemente qué es la fotosíntesis., response La fotosíntesis es el proceso por el cual las plantas convierten luz solar, agua y dióxido de carbono en oxígeno y glucosa.}
